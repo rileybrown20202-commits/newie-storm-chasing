@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Gallery</title>
+
+<link rel="stylesheet"
+href="css/style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">
+
+<img src="images/logo.png">
+
+<h1>NEWIE STORM CHASING</h1>
+
+</div>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="gallery.html">Gallery</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section class="page-title">
+
+<h2>Storm Gallery</h2>
+
+</section>
+
+<section class="gallery">
+
+<img src="images/storm1.jpg">
+
+<img src="images/storm2.jpg">
+
+<img src="images/storm3.jpg">
+
+<img src="images/storm4.jpg">
+
+</section>
+
+<footer>
+
+<p>
+
+© 2026 Newie Storm Chasing
+
+</p>
+
+</footer>
+
+<script>
+
+document
+.querySelectorAll(".gallery img")
+
+.forEach(img=>{
+
+img.onclick=()=>{
+
+window.open(img.src)
+
+}
+
+})
+
+</script>
+
+</body>
+
+</html>
